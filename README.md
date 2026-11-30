@@ -6,6 +6,8 @@
 
 A small Rust command-line tool that inspects X.509 certificates and **fails when any are expired, not yet valid, or about to expire**. Use it in CI or cron jobs to catch certificate outages early.
 
+![certpeek checking github.com's live certificate, then failing on one that expires in 7 days](docs/demo.gif)
+
 ## ✨ Features
 
 - Reads PEM files (including full chains), DER files, or stdin
